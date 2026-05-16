@@ -1,0 +1,12 @@
+{
+  "loginRequest": {
+      "email": "#(user)",
+      "password": "#(password)"
+    },
+  "beneficiarioRequest": {
+    "name": "#(name)",
+    "accountNumber": "#(accountNumber)",
+    "bankName": "#(bankName)",
+    "relationship": "#(relationship)"
+    }
+}
